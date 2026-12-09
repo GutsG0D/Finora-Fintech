@@ -17,3 +17,6 @@ Projeto Fintech realizado com HTML e Tailwind CSS, feito inteiramente sem o uso 
 | `dist/css/styles.css` | Contém os estilos prontos para uso, gerados pelo Tailwind CSS |
 | `dist/images`         | Contém imagens utilizadas no projeto                          |
 | `dist/index.html`     | Página inicial da aplicação                                   |
+
+## Github Page
+https://gutsg0d.github.io/Finora-Fintech/
