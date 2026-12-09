@@ -295,6 +295,9 @@
   .ml-\[-50\%\] {
     margin-left: -50%;
   }
+  .contents {
+    display: contents;
+  }
   .flex {
     display: flex;
   }
