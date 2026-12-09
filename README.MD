@@ -3,7 +3,7 @@
 Gustavo Ferreira de Camargo
 Turma: 1TDSOR - FIAP 2026
 
-![Finora Fintech Logo](./dist/images/Finora Finance Mascot Logo.png)
+![Finora Fintech Logo](./dist/images/Finora%20Finance%20Mascot%20Logo.png)
 ## Finora Fintech
 
 Projeto Fintech realizado com HTML e Tailwind CSS, feito inteiramente sem o uso de IA, para colocar em prática os aprendizados da Fase 4 - View.
