@@ -1,3 +1,4 @@
+![Fiap Logo](https://revistaensinosuperior.com.br/wp-content/uploads/2025/03/Fiap.png)
 # Atividade - Muito estilo sem sofrimento e Rede Social dos Desenvolvedores
 
 Gustavo Ferreira de Camargo
