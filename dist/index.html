@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Finora Fintech</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/4e39b5432f.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <main
+      class="w-dvw h-dvh flex flex-col justify-center bg-linear-to-tr from-finora-900 via-finora-500 to-finora-250 md:text-4xl text-2xl font-quicksand font-semibold gap-16"
+    >
+      <section
+        class="flex w-full h-[45%] md:h-full justify-center items-center"
+      >
+        <div
+          class="hidden w-[45%] md:w-[40%] h-[80%] bg-finora-500 rounded-finora-30 md:flex flex-col justify-end items-center"
+        >
+          <div class="h-full w-[130%] md:w-full flex flex-col justify-end">
+            <img
+              src="./images/Cheerful Calculator Mascot.png"
+              alt="Mascote Finora"
+              class="relative z-2 -mb-3 md:-mb-12 w-full h-[60%] md:h-auto"
+            />
+          </div>
+        </div>
+        <div
+          class="w-[85%] md:w-[40%] h-full md:h-[80%] bg-white rounded-finora-30 flex flex-col items-center ml-0 mt-0 md:-ml-28 md:-mt-16 py-6 md:py-12"
+        >
+          <div>
+            <img
+              src="./images/Finora Finance Logo.png"
+              alt="Logo Finora"
+              class="w-32 md:w-95 h-auto"
+            />
+          </div>
+          <div class="flex flex-col w-full mt-6">
+            <form
+              action=""
+              method="post"
+              class="flex flex-col items-center justify-center gap-4"
+            >
+              <div class="w-full flex flex-col items-center">
+                <div class="flex justify-start w-[90%] md:w-[60%]">
+                  <label for="cpfInput">CPF:</label>
+                </div>
+                <input
+                  type="text"
+                  id="cpfInput"
+                  placeholder="000.000.000-00"
+                  class="bg-finora-950 rounded-finora-30 w-[90%] md:w-[60%] h-9 md:h-15 text-center"
+                  required
+                  maxlength="14"
+                />
+              </div>
+              <div class="w-full flex flex-col items-center">
+                <div class="flex justify-start w-[90%] md:w-[60%]">
+                  <label for="passwordInput">Senha:</label>
+                </div>
+                <div class="relative flex justify-center w-[90%] md:w-[60%]">
+                  <i
+                    class="fa-regular fa-eye absolute right-2 top-[50%] -translate-y-1/2 cursor-pointer z-3"
+                  ></i>
+                  <input
+                    type="password"
+                    id="passwordInput"
+                    placeholder="************"
+                    class="bg-finora-950 rounded-finora-30 w-full h-9 md:h-15 text-center"
+                    required
+                    maxlength="12"
+                  />
+                </div>
+              </div>
+            </form>
+          </div>
+          <div class="w-full flex flex-col items-center mt-3 md:mt-6">
+            <span>OU</span>
+            <div class="w-full flex justify-center gap-4">
+              <button
+                type="submit"
+                class="bg-finora-500 rounded-finora-30 w-9 md:w-[35%] px-4 h-9 md:h-15 flex gap-4 justify-center items-center cursor-pointer mt-3 md:mt-6 hover:bg-finora-920 transition duration-500 md:text-xl 2xl:text-4xl"
+              >
+                <i class="fa-solid fa-fingerprint"></i>
+                <span class="hidden md:block"> BIOMETRIA </span>
+              </button>
+              <button
+                type="submit"
+                class="bg-finora-500 rounded-finora-30 w-9 md:w-[35%] px-4 h-9 md:h-15 flex gap-4 justify-center items-center cursor-pointer mt-3 md:mt-6 hover:bg-finora-920 transition duration-500 md:text-xl 2xl:text-4xl"
+              >
+                <i class="fa-brands fa-google"></i>
+                <span class="hidden md:block"> GOOGLE </span>
+              </button>
+            </div>
+            <div class="hidden md:flex flex-col justify-center items-center">
+              <p class="text-3xl">
+                Esqueceu sua
+                <a
+                  class="cursor-pointer font-bold hover:underline bg-linear-to-r from-finora-900 via-finora-500 to-finora-250 bg-clip-text text-transparent"
+                  >senha</a
+                >?
+              </p>
+              <p class="text-3xl">
+                Criar
+                <a
+                  class="cursor-pointer font-bold hover:underline bg-linear-to-r from-finora-900 via-finora-500 to-finora-250 bg-clip-text text-transparent"
+                  >conta</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="flex flex-col w-full justify-start items-center h-[20%] md:hidden"
+      >
+        <div
+          class="bg-finora-500 rounded-finora-30 w-[80%] h-full ml-8 flex justify-end items-start"
+        >
+          <img
+            src="./images/Curious Purple Mascot Thinking.png"
+            alt="Mascote Finora Dúvida"
+            class="w-[50%] object-contain relative z-2 -mt-12"
+          />
+        </div>
+        <div
+          class="bg-white rounded-finora-30 w-[80%] h-[50%] -mt-12 flex flex-col justify-center items-center"
+        >
+          <div class="flex flex-col justify-center items-center">
+            <p class="text-xl">
+              Esqueceu sua
+              <a
+                class="cursor-pointer font-bold hover:underline bg-linear-to-r from-finora-900 via-finora-500 to-finora-250 bg-clip-text text-transparent"
+                >senha</a
+              >?
+            </p>
+            <p class="text-xl">
+              Criar
+              <a
+                class="cursor-pointer font-bold hover:underline bg-linear-to-r from-finora-900 via-finora-500 to-finora-250 bg-clip-text text-transparent"
+                >conta</a
+              >
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

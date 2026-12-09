@@ -1,0 +1,17 @@
+# Atividade - Muito estilo sem sofrimento e Rede Social dos Desenvolvedores
+
+Gustavo Ferreira de Camargo
+Turma: 1TDSOR - FIAP 2026
+
+## Finora Fintech
+
+Projeto Fintech realizado com HTML e Tailwind CSS, feito inteiramente sem o uso de IA, para colocar em prática os aprendizados da Fase 4 - View.
+
+## Árvore de pastas e arquivos do repositório
+
+| Pasta/Arquivo         | O que tem                                                     |
+| --------------------- | ------------------------------------------------------------- |
+| `src/css/input.css`   | Contém os estilos base e import do Tailwind CSS               |
+| `dist/css/styles.css` | Contém os estilos prontos para uso, gerados pelo Tailwind CSS |
+| `dist/images`         | Contém imagens utilizadas no projeto                          |
+| `dist/index.html`     | Página inicial da aplicação                                   |

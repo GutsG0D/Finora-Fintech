@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-finora-950: #788ede;
+  --color-finora-920: #8668f3;
+  --color-finora-900: #8378de;
+  --color-finora-500: #a378de;
+  --color-finora-250: #7baafc;
+  --radius-finora-30: 30px;
+  --font-quicksand: "Quicksand", sans-serif;
+}
